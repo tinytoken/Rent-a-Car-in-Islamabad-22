@@ -1,0 +1,40 @@
+{
+  "content": [
+    {
+      "id": "services-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f4f4f5",
+        "padding": "80px 0"
+      },
+      "elements": [
+        {
+          "id": "services-grid",
+          "elType": "column",
+          "elements": [
+            {
+              "id": "service-card-1",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title": "Rent a Car Islamabad",
+                "description": "Wide range of economy and luxury cars for daily, weekly, or monthly rental in Islamabad.",
+                "icon": "fa-car"
+              }
+            },
+            {
+              "id": "service-card-2",
+              "elType": "widget",
+              "widgetType": "icon-box",
+              "settings": {
+                "title": "Airport Transfer",
+                "description": "Punctual pickup and drop-off services for Islamabad International Airport (ISB) 24/7.",
+                "icon": "fa-plane"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "section",
+      "settings": {
+        "background_image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70",
+        "background_overlay": "rgba(9, 9, 11, 0.8)",
+        "padding": "100px 0"
+      },
+      "elements": [
+        {
+          "id": "hero-title",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Premium Rent a Car & Airport Transfer in Islamabad",
+            "header_size": "h1",
+            "color": "#ffffff"
+          }
+        },
+        {
+          "id": "hero-description",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "content": "Safe, reliable, and affordable 24/7 car rental service for local residents, business professionals, and international travelers visiting Pakistan.",
+            "color": "#a1a1aa"
+          }
+        },
+        {
+          "id": "hero-cta",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Call Now",
+            "link": "tel:03258358368",
+            "background_color": "#10b981"
+          }
+        }
+      ]
+    }
+  ]
+}
